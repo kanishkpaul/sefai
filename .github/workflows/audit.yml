@@ -24,7 +24,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Check advisories, licenses, bans and sources
-        uses: EmbarkStudios/cargo-deny-action@3c6349835b2b7b196a839186cb8b78e02f7b5f25
+        uses: EmbarkStudios/cargo-deny-action@81891abc19297b21343b15ef67dc61e4aea74fda
         with:
           command: check
           arguments: --all-features
